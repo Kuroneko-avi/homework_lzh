@@ -1,0 +1,9 @@
+{
+  "topic": 3,
+  "num_samples": 231,
+  "batch_size": 1,
+  "device": "cpu",
+  "model_load_sec": 3.508755031041801,
+  "inference_sec": 8.159233762009535,
+  "avg_inference_ms": 35.32135827709755
+}

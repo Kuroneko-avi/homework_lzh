@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+.venv/
+/pk/input/*
+!/pk/input/README.md
+/pk/results/*
+!/pk/results/README.md

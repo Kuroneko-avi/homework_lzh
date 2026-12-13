@@ -1,0 +1,31 @@
+{
+  "folds": [
+    {
+      "fold": 1,
+      "n": 2798,
+      "laya": 0.9057143470215236,
+      "baseline": 0.8874803927930397
+    },
+    {
+      "fold": 2,
+      "n": 2798,
+      "laya": 0.8931570201130727,
+      "baseline": 0.8823860315654429
+    },
+    {
+      "fold": 3,
+      "n": 2797,
+      "laya": 0.8954931088974065,
+      "baseline": 0.8701177318548772
+    }
+  ],
+  "laya": 0.8984946439752228,
+  "baseline": 0.8804365941190433,
+  "gain": 0.018058049856179537,
+  "ci95": [
+    0.011500899258773636,
+    0.024283421047673927
+  ],
+  "n": 8393,
+  "scope": "Three folds within original fit rows; hyperparameters preselected on separate validation data."
+}

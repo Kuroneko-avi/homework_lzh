@@ -1,0 +1,78 @@
+﻿level1_id,level1_name,level1_zh,group_size,level2_label_id,level2_label
+L1_CARD_ISSUANCE,card_issuance_and_delivery,卡片申请、续期、激活与寄送,10,0,activate_my_card
+L1_CARD_ISSUANCE,card_issuance_and_delivery,卡片申请、续期、激活与寄送,10,9,card_about_to_expire
+L1_CARD_ISSUANCE,card_issuance_and_delivery,卡片申请、续期、激活与寄送,10,11,card_arrival
+L1_CARD_ISSUANCE,card_issuance_and_delivery,卡片申请、续期、激活与寄送,10,12,card_delivery_estimate
+L1_CARD_ISSUANCE,card_issuance_and_delivery,卡片申请、续期、激活与寄送,10,13,card_linking
+L1_CARD_ISSUANCE,card_issuance_and_delivery,卡片申请、续期、激活与寄送,10,37,get_disposable_virtual_card
+L1_CARD_ISSUANCE,card_issuance_and_delivery,卡片申请、续期、激活与寄送,10,38,get_physical_card
+L1_CARD_ISSUANCE,card_issuance_and_delivery,卡片申请、续期、激活与寄送,10,39,getting_spare_card
+L1_CARD_ISSUANCE,card_issuance_and_delivery,卡片申请、续期、激活与寄送,10,40,getting_virtual_card
+L1_CARD_ISSUANCE,card_issuance_and_delivery,卡片申请、续期、激活与寄送,10,43,order_physical_card
+L1_CARD_USAGE_SECURITY,card_usage_and_security,卡片故障、安全挂失、密码与支付方式,11,2,apple_pay_or_google_pay
+L1_CARD_USAGE_SECURITY,card_usage_and_security,卡片故障、安全挂失、密码与支付方式,11,10,card_acceptance
+L1_CARD_USAGE_SECURITY,card_usage_and_security,卡片故障、安全挂失、密码与支付方式,11,14,card_not_working
+L1_CARD_USAGE_SECURITY,card_usage_and_security,卡片故障、安全挂失、密码与支付方式,11,18,card_swallowed
+L1_CARD_USAGE_SECURITY,card_usage_and_security,卡片故障、安全挂失、密码与支付方式,11,21,change_pin
+L1_CARD_USAGE_SECURITY,card_usage_and_security,卡片故障、安全挂失、密码与支付方式,11,22,compromised_card
+L1_CARD_USAGE_SECURITY,card_usage_and_security,卡片故障、安全挂失、密码与支付方式,11,23,contactless_not_working
+L1_CARD_USAGE_SECURITY,card_usage_and_security,卡片故障、安全挂失、密码与支付方式,11,29,disposable_card_limits
+L1_CARD_USAGE_SECURITY,card_usage_and_security,卡片故障、安全挂失、密码与支付方式,11,41,lost_or_stolen_card
+L1_CARD_USAGE_SECURITY,card_usage_and_security,卡片故障、安全挂失、密码与支付方式,11,49,pin_blocked
+L1_CARD_USAGE_SECURITY,card_usage_and_security,卡片故障、安全挂失、密码与支付方式,11,72,virtual_card_not_working
+L1_CARD_PAYMENTS_REFUNDS,card_payments_and_refunds,刷卡交易异常、费用、退款与重复扣款,11,15,card_payment_fee_charged
+L1_CARD_PAYMENTS_REFUNDS,card_payments_and_refunds,刷卡交易异常、费用、退款与重复扣款,11,16,card_payment_not_recognised
+L1_CARD_PAYMENTS_REFUNDS,card_payments_and_refunds,刷卡交易异常、费用、退款与重复扣款,11,17,card_payment_wrong_exchange_rate
+L1_CARD_PAYMENTS_REFUNDS,card_payments_and_refunds,刷卡交易异常、费用、退款与重复扣款,11,25,declined_card_payment
+L1_CARD_PAYMENTS_REFUNDS,card_payments_and_refunds,刷卡交易异常、费用、退款与重复扣款,11,28,direct_debit_payment_not_recognised
+L1_CARD_PAYMENTS_REFUNDS,card_payments_and_refunds,刷卡交易异常、费用、退款与重复扣款,11,34,extra_charge_on_statement
+L1_CARD_PAYMENTS_REFUNDS,card_payments_and_refunds,刷卡交易异常、费用、退款与重复扣款,11,45,pending_card_payment
+L1_CARD_PAYMENTS_REFUNDS,card_payments_and_refunds,刷卡交易异常、费用、退款与重复扣款,11,51,Refund_not_showing_up
+L1_CARD_PAYMENTS_REFUNDS,card_payments_and_refunds,刷卡交易异常、费用、退款与重复扣款,11,52,request_refund
+L1_CARD_PAYMENTS_REFUNDS,card_payments_and_refunds,刷卡交易异常、费用、退款与重复扣款,11,53,reverted_card_payment?
+L1_CARD_PAYMENTS_REFUNDS,card_payments_and_refunds,刷卡交易异常、费用、退款与重复扣款,11,63,transaction_charged_twice
+L1_CASH_ATM,cash_and_atm,ATM 支持与现金提取问题,7,3,atm_support
+L1_CASH_ATM,cash_and_atm,ATM 支持与现金提取问题,7,19,cash_withdrawal_charge
+L1_CASH_ATM,cash_and_atm,ATM 支持与现金提取问题,7,20,cash_withdrawal_not_recognised
+L1_CASH_ATM,cash_and_atm,ATM 支持与现金提取问题,7,26,declined_cash_withdrawal
+L1_CASH_ATM,cash_and_atm,ATM 支持与现金提取问题,7,46,pending_cash_withdrawal
+L1_CASH_ATM,cash_and_atm,ATM 支持与现金提取问题,7,75,wrong_amount_of_cash_received
+L1_CASH_ATM,cash_and_atm,ATM 支持与现金提取问题,7,76,wrong_exchange_rate_for_cash_withdrawal
+L1_TOP_UP_DEPOSITS,top_up_and_deposits,账户充值、入金、验证与存款到账,11,4,automatic_top_up
+L1_TOP_UP_DEPOSITS,top_up_and_deposits,账户充值、入金、验证与存款到账,11,6,balance_not_updated_after_cheque_or_cash_deposit
+L1_TOP_UP_DEPOSITS,top_up_and_deposits,账户充值、入金、验证与存款到账,11,47,pending_top_up
+L1_TOP_UP_DEPOSITS,top_up_and_deposits,账户充值、入金、验证与存款到账,11,56,top_up_by_bank_transfer_charge
+L1_TOP_UP_DEPOSITS,top_up_and_deposits,账户充值、入金、验证与存款到账,11,57,top_up_by_card_charge
+L1_TOP_UP_DEPOSITS,top_up_and_deposits,账户充值、入金、验证与存款到账,11,58,top_up_by_cash_or_cheque
+L1_TOP_UP_DEPOSITS,top_up_and_deposits,账户充值、入金、验证与存款到账,11,59,top_up_failed
+L1_TOP_UP_DEPOSITS,top_up_and_deposits,账户充值、入金、验证与存款到账,11,60,top_up_limits
+L1_TOP_UP_DEPOSITS,top_up_and_deposits,账户充值、入金、验证与存款到账,11,61,top_up_reverted
+L1_TOP_UP_DEPOSITS,top_up_and_deposits,账户充值、入金、验证与存款到账,11,62,topping_up_by_card
+L1_TOP_UP_DEPOSITS,top_up_and_deposits,账户充值、入金、验证与存款到账,11,71,verify_top_up
+L1_TRANSFERS,transfers_and_receiving,银行转账、汇款与收款状态,11,5,balance_not_updated_after_bank_transfer
+L1_TRANSFERS,transfers_and_receiving,银行转账、汇款与收款状态,11,7,beneficiary_not_allowed
+L1_TRANSFERS,transfers_and_receiving,银行转账、汇款与收款状态,11,8,cancel_transfer
+L1_TRANSFERS,transfers_and_receiving,银行转账、汇款与收款状态,11,27,declined_transfer
+L1_TRANSFERS,transfers_and_receiving,银行转账、汇款与收款状态,11,35,failed_transfer
+L1_TRANSFERS,transfers_and_receiving,银行转账、汇款与收款状态,11,48,pending_transfer
+L1_TRANSFERS,transfers_and_receiving,银行转账、汇款与收款状态,11,50,receiving_money
+L1_TRANSFERS,transfers_and_receiving,银行转账、汇款与收款状态,11,64,transfer_fee_charged
+L1_TRANSFERS,transfers_and_receiving,银行转账、汇款与收款状态,11,65,transfer_into_account
+L1_TRANSFERS,transfers_and_receiving,银行转账、汇款与收款状态,11,66,transfer_not_received_by_recipient
+L1_TRANSFERS,transfers_and_receiving,银行转账、汇款与收款状态,11,67,transfer_timing
+L1_CURRENCY_SUPPORT,currency_and_platform_support,换汇、支持国家、币种与卡组织,7,24,country_support
+L1_CURRENCY_SUPPORT,currency_and_platform_support,换汇、支持国家、币种与卡组织,7,31,exchange_charge
+L1_CURRENCY_SUPPORT,currency_and_platform_support,换汇、支持国家、币种与卡组织,7,32,exchange_rate
+L1_CURRENCY_SUPPORT,currency_and_platform_support,换汇、支持国家、币种与卡组织,7,33,exchange_via_app
+L1_CURRENCY_SUPPORT,currency_and_platform_support,换汇、支持国家、币种与卡组织,7,36,fiat_currency_support
+L1_CURRENCY_SUPPORT,currency_and_platform_support,换汇、支持国家、币种与卡组织,7,54,supported_cards_and_currencies
+L1_CURRENCY_SUPPORT,currency_and_platform_support,换汇、支持国家、币种与卡组织,7,73,visa_or_mastercard
+L1_ACCOUNT_IDENTITY,account_and_identity,账户设置、身份核验、安全登录与销户,9,1,age_limit
+L1_ACCOUNT_IDENTITY,account_and_identity,账户设置、身份核验、安全登录与销户,9,30,edit_personal_details
+L1_ACCOUNT_IDENTITY,account_and_identity,账户设置、身份核验、安全登录与销户,9,42,lost_or_stolen_phone
+L1_ACCOUNT_IDENTITY,account_and_identity,账户设置、身份核验、安全登录与销户,9,44,passcode_forgotten
+L1_ACCOUNT_IDENTITY,account_and_identity,账户设置、身份核验、安全登录与销户,9,55,terminate_account
+L1_ACCOUNT_IDENTITY,account_and_identity,账户设置、身份核验、安全登录与销户,9,68,unable_to_verify_identity
+L1_ACCOUNT_IDENTITY,account_and_identity,账户设置、身份核验、安全登录与销户,9,69,verify_my_identity
+L1_ACCOUNT_IDENTITY,account_and_identity,账户设置、身份核验、安全登录与销户,9,70,verify_source_of_funds
+L1_ACCOUNT_IDENTITY,account_and_identity,账户设置、身份核验、安全登录与销户,9,74,why_verify_identity

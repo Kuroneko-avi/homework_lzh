@@ -1,0 +1,11 @@
+﻿id,pred_label,confidence,latency_ms
+SAMPLE3_01,card_linking,0.34421802,50.7842
+SAMPLE3_02,card_delivery_estimate,0.69983159,44.8830
+SAMPLE3_03,pin_blocked,0.98836148,48.7661
+SAMPLE3_04,balance_not_updated_after_cheque_or_cash_deposit,0.52101881,36.3373
+SAMPLE3_05,reverted_card_payment?,0.94395062,52.7563
+SAMPLE3_06,wrong_amount_of_cash_received,0.97719003,51.1690
+SAMPLE3_07,top_up_by_card_charge,0.87302969,56.2070
+SAMPLE3_08,transfer_not_received_by_recipient,0.92818314,37.7343
+SAMPLE3_09,exchange_via_app,0.58099628,43.9186
+SAMPLE3_10,terminate_account,0.62772181,48.6328

@@ -1,0 +1,271 @@
+﻿id,text,truth,laya,laya_conf,laya_ms,baseline,baseline_conf,baseline_ms,stage
+PUB_0000,How do I locate my card?,card_arrival,order_physical_card,0.51026865,42.8314,get_physical_card,0.4991302907094644,8.711653994396329,level2
+PUB_0005,When will I get my card?,card_arrival,card_delivery_estimate,0.95179251,36.9235,card_delivery_estimate,0.9839251390571964,1.0996800265274942,level2
+PUB_0011,How long does a card delivery take?,card_arrival,card_delivery_estimate,0.96487045,39.0517,card_delivery_estimate,0.9910868887212303,1.0166270076297224,level2
+PUB_0022,How long should my new card take to arrive?,card_arrival,card_delivery_estimate,0.57955968,41.6326,card_arrival,0.9696514229461723,0.9390400373376906,level2
+PUB_0032,How do I know when my card will arrive?,card_arrival,card_delivery_estimate,0.91700143,52.7231,card_delivery_estimate,0.8583711557812098,0.9901140001602471,level2
+PUB_0036,"I'm starting to think my card is lost because it still hasn't arrived, can you help?",card_arrival,lost_or_stolen_card,0.58014285,62.0475,lost_or_stolen_card,0.843117740354485,1.0090889991261065,level1
+PUB_0037,Is there tracking info available?,card_arrival,why_verify_identity,0.19448733,39.1413,card_arrival,0.9375775229830188,1.0769230430014431,level1
+PUB_0079,Can I link another card to my account?,card_linking,getting_spare_card,0.8592708,41.1513,getting_spare_card,0.8266829325411921,0.9690159931778908,level2
+PUB_0093,Is it a good time to exchange?,exchange_rate,exchange_via_app,0.40851494,41.3101,exchange_via_app,0.2617941652164636,0.9705219999887049,level2
+PUB_0118,when does the rate get determined,exchange_rate,card_delivery_estimate,0.2403017,29.3004,exchange_rate,0.8820889568817534,0.9567830129526556,level1
+PUB_0138,Why am I being charged more ?,card_payment_wrong_exchange_rate,transaction_charged_twice,0.48457244,27.6582,card_payment_fee_charged,0.3652571920606524,0.9797969833016396,level2
+PUB_0156,How can I check the exchange rate applied to my transaction?,card_payment_wrong_exchange_rate,exchange_rate,0.51367616,34.7569,wrong_exchange_rate_for_cash_withdrawal,0.9498624712098737,1.0183359845541418,level1
+PUB_0162,I'm not okay with this fee on my statement.,extra_charge_on_statement,declined_card_payment,0.32064119,54.7315,extra_charge_on_statement,0.8557179678208985,1.0363910114392638,level2
+PUB_0164,There is a fee I don't recognize on my statement.,extra_charge_on_statement,card_payment_not_recognised,0.84848908,39.3968,card_payment_not_recognised,0.7206439805446561,0.9897039853967726,level2
+PUB_0173,Where did this fee come from?,extra_charge_on_statement,card_payment_not_recognised,0.18936342,30.413,verify_source_of_funds,0.7682401388918224,0.9502120083197951,level2
+PUB_0189,"I am a new customer, and I happened to look at my app and there is a charge I am not familiar with.  Could you tell me why the extra charge is there?",extra_charge_on_statement,card_payment_not_recognised,0.53354317,64.7425,extra_charge_on_statement,0.3303909958045046,1.1192909441888332,level2
+PUB_0198,I'm quite confused as to what is going on. There is some odd extra pound charge on my statement in the app that's just listed as pending and doesn't go away since a couple days.,extra_charge_on_statement,pending_card_payment,0.50876488,61.3099,extra_charge_on_statement,0.9725185642133655,1.112853002268821,level2
+PUB_0235,Where's accounting for my cash withdrawal?,pending_cash_withdrawal,cash_withdrawal_charge,0.50269906,41.5184,cash_withdrawal_charge,0.47979772870883736,1.094612991437316,level2
+PUB_0236,My account was charged for a withdraw I tried to make that was decline.,pending_cash_withdrawal,cash_withdrawal_charge,0.37623928,44.0083,declined_card_payment,0.27515274409700413,1.0444860090501606,level2
+PUB_0237,how long does it take to post atm with drawl,pending_cash_withdrawal,balance_not_updated_after_bank_transfer,0.18026973,29.4679,card_delivery_estimate,0.12413434392157785,0.9956109570339322,level1
+PUB_0246,"There is an incoming payment into my account, but it is deactivated. Will they still be processed?",fiat_currency_support,reverted_card_payment?,0.49180574,41.7847,balance_not_updated_after_cheque_or_cash_deposit,0.33530102609624896,1.2290430022403598,level1
+PUB_0255,How do I change currencies to euros?,fiat_currency_support,exchange_via_app,0.97352458,39.2648,fiat_currency_support,0.9216563403673738,0.9615870076231658,level2
+PUB_0264,Am I able to exchange currencies?,fiat_currency_support,exchange_via_app,0.99525753,27.7985,exchange_via_app,0.9861280275699338,0.9607110405340791,level2
+PUB_0268,I want to make a currency exchange to EU.,fiat_currency_support,exchange_via_app,0.67941602,44.4287,exchange_via_app,0.8851635981295901,0.9653450106270611,level2
+PUB_0271,Can I exchange currencies?,fiat_currency_support,exchange_via_app,0.97996429,31.2342,exchange_via_app,0.9488336651127945,0.936117023229599,level2
+PUB_0276,How do I accept exchanges to EU?,fiat_currency_support,country_support,0.36143323,39.3768,exchange_charge,0.264265875621339,0.9469999931752682,level2
+PUB_0279,What countries can I travel to and have access to their currencies?,fiat_currency_support,country_support,0.87379811,54.1983,country_support,0.5067714978453012,1.0124359978362918,level2
+PUB_0281,my card was not in the mail again can you advise?,card_delivery_estimate,card_arrival,0.22433691,47.4909,declined_card_payment,0.4458837999637479,0.9278469951823354,level2
+PUB_0301,"Ordered awhile back, what is the ETA in the US?",card_delivery_estimate,country_support,0.3590878,44.3143,request_refund,0.5319624024190196,1.0367659851908684,level1
+PUB_0311,When can I expect to receive my new card?,card_delivery_estimate,card_arrival,0.57789568,30.9589,card_delivery_estimate,0.9256655239433865,0.9529740200378001,level2
+PUB_0312,I am waiting for my card to arrive.,card_delivery_estimate,card_arrival,0.99503989,37.53,card_arrival,0.9679046621803843,0.9435960091650486,level2
+PUB_0315,What's the U.S. Delivery time?,card_delivery_estimate,country_support,0.153741,38.9995,card_delivery_estimate,0.9784993594099028,0.9478219435550272,level1
+PUB_0339,How do I make sure I don't run out of money on my card while traveling?,automatic_top_up,compromised_card,0.20913665,33.1305,automatic_top_up,0.5934938164421263,1.0010169935412705,level1
+PUB_0345,Can I space out how often money is transferred along my travels?,automatic_top_up,receiving_money,0.39403617,33.9314,automatic_top_up,0.34218470151918307,1.0686619789339602,level1
+PUB_0360,I've tried my card a bunch of times and it never worked.,card_not_working,pin_blocked,0.25446851,37.647,compromised_card,0.1812194981849918,1.1693619890138507,level2
+PUB_0367,Can you please identify the problem with my bank card?,card_not_working,compromised_card,0.09123163,28.2099,unable_to_verify_identity,0.17554899192135962,1.1100370320491493,level2
+PUB_0368,How do I unblock my card using the app?,card_not_working,pin_blocked,0.75576948,28.7798,pin_blocked,0.9272712773828813,0.9904259932227433,level2
+PUB_0434,Can I change my currency from USD to EUR?,exchange_via_app,fiat_currency_support,0.71237244,29.2555,fiat_currency_support,0.9802369849190817,0.9532760013826191,level2
+PUB_0453,Is a copy of the police report necessary for completing the report process?,lost_or_stolen_card,verify_my_identity,0.35831708,40.6365,transaction_charged_twice,0.09064547501541981,1.0300480062142015,level1
+PUB_0457,Help!  I can't find my card.,lost_or_stolen_card,order_physical_card,0.37325152,42.7985,lost_or_stolen_card,0.8768400150010578,1.0567110148258507,level1
+PUB_0459,I need help with a lost card,lost_or_stolen_card,order_physical_card,0.53266923,38.753,lost_or_stolen_card,0.9798237419930014,0.9492509998381138,level1
+PUB_0462,I think I lost my card . I dont know how long it has been missing. Can you see if maybe someone else has been using it?,lost_or_stolen_card,compromised_card,0.84467049,50.9773,lost_or_stolen_card,0.6455541048946808,1.0308020282536745,level2
+PUB_0476,I cannot find my credit card.,lost_or_stolen_card,card_arrival,0.51615838,35.6326,topping_up_by_card,0.9639292404580031,1.3561859959736466,level1
+PUB_0477,Are you able to locate my card?,lost_or_stolen_card,card_arrival,0.37414606,32.682,lost_or_stolen_card,0.5271594602958498,1.0194050264544785,level1
+PUB_0521,Where can I view my PIN?,pin_blocked,get_physical_card,0.73445204,26.8564,get_physical_card,0.9060851279307204,0.9109110105782747,level1
+PUB_0534,What do I do if the bank machine won't accept my PIN attempts anymore?,pin_blocked,card_not_working,0.79781897,50.4598,card_not_working,0.9511371816194456,1.086429983843118,level2
+PUB_0551,Can I reactivate my PIN?,pin_blocked,get_physical_card,0.91559492,37.9364,card_linking,0.6634603013385162,0.9429599740542471,level1
+PUB_0555,"My card's frozen, what can I do?",pin_blocked,lost_or_stolen_card,0.50607564,44.1792,card_not_working,0.8552217792782786,1.0234409710392356,level2
+PUB_0561,My contanctless has stopped working,contactless_not_working,card_not_working,0.28889714,30.4712,contactless_not_working,0.9217757353071904,0.9736520005390048,level2
+PUB_0562,what is required documents for new card process ?,contactless_not_working,card_arrival,0.23457689,30.8558,verify_my_identity,0.4574603114887439,0.9813110227696598,level1
+PUB_0572,Contactless isn't working for me,contactless_not_working,unable_to_verify_identity,0.37528806,28.0127,contactless_not_working,0.9995447763401741,0.9540030150674284,level1
+PUB_0586,what is the charges for new card?,contactless_not_working,order_physical_card,0.4178119,31.4866,top_up_by_card_charge,0.25929413281813546,0.9500980377197266,level1
+PUB_0599,Should i reinstall the payment app?,contactless_not_working,request_refund,0.37547467,27.0362,contactless_not_working,0.38449297751977246,0.9261280065402389,level1
+PUB_0602,"I need to make a transfer, what will the fee be?",top_up_by_bank_transfer_charge,transfer_fee_charged,0.77329109,39.6596,top_up_by_bank_transfer_charge,0.9404720715839595,1.126046001445502,level1
+PUB_0614,Will a transfer incur a fee?,top_up_by_bank_transfer_charge,transfer_fee_charged,0.72586577,27.7929,transfer_fee_charged,0.9192159826349403,0.9257710189558566,level1
+PUB_0617,Will I be charged if someone needs to send me money?,top_up_by_bank_transfer_charge,transfer_fee_charged,0.49681256,34.1193,receiving_money,0.4637951261692679,1.0963340173475444,level1
+PUB_0618,What are the fees for top-ups?,top_up_by_bank_transfer_charge,top_up_by_card_charge,0.99502615,33.6912,top_up_by_card_charge,0.9744100639824315,1.0479780030436814,level2
+PUB_0629,is there a fee for a transfer? if so how much will it be?,top_up_by_bank_transfer_charge,transfer_fee_charged,0.55718131,30.6962,top_up_by_bank_transfer_charge,0.970388754181531,1.0959579958580434,level1
+PUB_0630,Please tell me about SWIFT transfers at this bank.,top_up_by_bank_transfer_charge,transfer_into_account,0.36678437,27.4765,top_up_by_bank_transfer_charge,0.9761282166612453,1.4256259892135859,level1
+PUB_0632,Can you tell me what the transfer policy is?,top_up_by_bank_transfer_charge,transfer_timing,0.40170576,28.4603,pending_transfer,0.199037980734971,0.9630449931137264,level1
+PUB_0636,What us the fee to transfer money from my bank?,top_up_by_bank_transfer_charge,transfer_fee_charged,0.90983031,34.9247,transfer_into_account,0.629786796722564,0.9174529695883393,level1
+PUB_0639,can i do a transfer with swift,top_up_by_bank_transfer_charge,transfer_into_account,0.43270099,27.379,top_up_by_bank_transfer_charge,0.999427849281742,1.0225209989584982,level1
+PUB_0641,My card was topped this morning but I can't see the funds. Why didn't it complete?,pending_top_up,top_up_reverted,0.25321238,32.9457,pending_top_up,0.3728857768146663,1.0532980086281896,level2
+PUB_0647,"I've already topped up, but I cannot see the funds being available. What happened?",pending_top_up,top_up_reverted,0.3453888,33.1533,top_up_failed,0.6490250877606065,1.5186109812930226,level2
+PUB_0666,"OMG!  I'm trying to load my card and it wont top up!  I desperately need the money either on my card or in my bank, where is it?",pending_top_up,topping_up_by_card,0.36038508,41.5683,top_up_failed,0.4016231622140332,2.5546459946781397,level2
+PUB_0673,Where is the money I topped off with?,pending_top_up,top_up_by_cash_or_cheque,0.5321682,39.9711,top_up_reverted,0.2521149494149854,0.9874810348264873,level2
+PUB_0718,Can I change the amount I made on a payment that I made to the payment is correct.,cancel_transfer,card_payment_wrong_exchange_rate,0.30246975,31.7643,card_payment_wrong_exchange_rate,0.7323239635768406,1.0320169967599213,level1
+PUB_0763,Why did I not get my cash back after I withdrew?,wrong_amount_of_cash_received,declined_cash_withdrawal,0.54487636,36.6696,wrong_amount_of_cash_received,0.5754449823454302,1.1398239876143634,level2
+PUB_0773,Where is the money I pushed it's on my mobile app as being withdrawn.,wrong_amount_of_cash_received,cash_withdrawal_not_recognised,0.60203494,40.5746,cash_withdrawal_not_recognised,0.12253766558612292,1.118496002163738,level2
+PUB_0775,My cash withdrawal was partly declined,wrong_amount_of_cash_received,declined_cash_withdrawal,0.99326794,30.5436,declined_cash_withdrawal,0.9848258045335236,0.9449039935134351,level2
+PUB_0798,did not receive correct cash upon withdrawal,wrong_amount_of_cash_received,wrong_exchange_rate_for_cash_withdrawal,0.43774488,36.5363,cash_withdrawal_not_recognised,0.9270870169864143,1.0474289883859456,level2
+PUB_0799,Will declined funds I tried to withdraw be returned to me?,wrong_amount_of_cash_received,declined_cash_withdrawal,0.87150155,45.6376,declined_cash_withdrawal,0.9310952122124591,0.9904929902404547,level2
+PUB_0812,im not sure what this charge is for,card_payment_fee_charged,card_payment_not_recognised,0.52090128,29.2979,extra_charge_on_statement,0.3835058300572847,0.9897970012389123,level2
+PUB_0830,Is using my card free?,card_payment_fee_charged,activate_my_card,0.45942232,26.8426,compromised_card,0.4339242533696002,1.0582459508441389,level1
+PUB_0832,What fees apply when using a card?,card_payment_fee_charged,order_physical_card,0.37635127,27.5919,card_payment_fee_charged,0.862189101715588,0.9990570251829922,level1
+PUB_0849,how long do money transfers take?,transfer_not_received_by_recipient,balance_not_updated_after_bank_transfer,0.33518365,38.0293,balance_not_updated_after_bank_transfer,0.45301181648001027,0.9755989885888994,level2
+PUB_0851,Where is the transfer I started?,transfer_not_received_by_recipient,transfer_timing,0.59535065,31.0187,get_physical_card,0.6353052495221759,1.0533069726079702,level2
+PUB_0852,transaction failed?,transfer_not_received_by_recipient,failed_transfer,0.89434439,30.8668,failed_transfer,0.8362222165024478,0.9599160403013229,level2
+PUB_0857,I need to find out why my transfer didn't get there.,transfer_not_received_by_recipient,failed_transfer,0.84926253,30.8354,failed_transfer,0.8207160278331048,1.1283549829386175,level2
+PUB_0873,When will my funds transfer?,transfer_not_received_by_recipient,balance_not_updated_after_bank_transfer,0.74671844,28.1677,verify_source_of_funds,0.3259717528781014,1.1226399801671505,level2
+PUB_0881,"I need support options, I want to top my card",supported_cards_and_currencies,topping_up_by_card,0.22210708,29.7848,supported_cards_and_currencies,0.7414732293171625,1.0315179824829102,level1
+PUB_0908,What options do I have in regards to payment?,supported_cards_and_currencies,card_payment_fee_charged,0.47282376,28.7646,supported_cards_and_currencies,0.3370830671258355,1.0437709861434996,level1
+PUB_0911,What cards to do you support to top up.,supported_cards_and_currencies,top_up_reverted,0.14607091,29.3118,supported_cards_and_currencies,0.9568205177213904,0.9483019821345806,level1
+PUB_0912,Do you accept other currencies besides US Dollars?,supported_cards_and_currencies,fiat_currency_support,0.91141924,29.139,fiat_currency_support,0.5192692013246535,0.9692389867268503,level2
+PUB_0945,Can I get a copy of the card by email?,getting_virtual_card,card_arrival,0.39336549,42.724,edit_personal_details,0.11889987432642901,0.9343790006823838,level2
+PUB_0962,Can I use my card for payment all over the world?,card_acceptance,country_support,0.36677359,28.5491,country_support,0.7705130255101263,0.9462269954383373,level1
+PUB_0964,Where can the card be used?,card_acceptance,order_physical_card,0.17430713,27.1719,card_acceptance,0.9671711514914506,0.9801019914448261,level1
+PUB_0968,Can I use my card anywhere I want?,card_acceptance,order_physical_card,0.55583577,29.0212,card_acceptance,0.9515956591247628,0.9388640173710883,level1
+PUB_0979,"I am traveling to Germany, Will I be able to use my card there?",card_acceptance,country_support,0.67496309,45.2893,card_not_working,0.22014742145025037,1.1046220315620303,level1
+PUB_0980,What stores will take my credit card as payment?,card_acceptance,card_payment_fee_charged,0.32524314,39.389,pending_card_payment,0.4081919559226637,1.0719079873524606,level1
+PUB_0997,Where am I able to use the card?,card_acceptance,order_physical_card,0.59965452,27.6223,card_not_working,0.4382579697862778,1.0004229843616486,level1
+PUB_0998,What can I use my card to pay for?,card_acceptance,card_payment_fee_charged,0.52138027,29.1272,card_acceptance,0.3377553414199,0.9339210228063166,level1
+PUB_1003,"My top-up showed as complete, but it's no longer there! What's going on here?",top_up_reverted,pending_top_up,0.45520517,40.4767,pending_top_up,0.6456317554021157,1.1038999655283988,level2
+PUB_1004,"Hi, i don't know what's going on i've just paid for my top up twice by accident can you help me get a refund please.",top_up_reverted,request_refund,0.69705757,50.832,request_refund,0.30458035253118604,1.1566549655981362,level1
+PUB_1006,The app wouldn't accept my top up.,top_up_reverted,top_up_failed,0.97150285,41.3197,top_up_failed,0.9168780644169308,1.037179958075285,level2
+PUB_1008,"I believe my money did not go through with my top up, was there a problem on your end?",top_up_reverted,top_up_failed,0.59306011,58.1133,top_up_failed,0.7664816295179097,1.0195340146310627,level2
+PUB_1010,I put money into my account for the minimum balance but the application didn't accept.,top_up_reverted,balance_not_updated_after_cheque_or_cash_deposit,0.89317292,54.6696,balance_not_updated_after_cheque_or_cash_deposit,0.6188768422816958,1.0519310017116368,level2
+PUB_1025,I tryed to make a top-up with cryptocurrency but the payment was referted.,top_up_reverted,top_up_failed,0.35147636,50.1282,beneficiary_not_allowed,0.37886207944710787,0.9913260000757873,level2
+PUB_1032,My top-up was revoked.,top_up_reverted,top_up_failed,0.50944228,29.0498,top_up_reverted,0.9296244562942542,0.9526909561827779,level2
+PUB_1038,On my last transaction it seem that my top-up was not successful.,top_up_reverted,top_up_failed,0.39412699,31.8572,top_up_failed,0.8539925957934156,0.9728639852255583,level2
+PUB_1046,How can I get the cash deposit to show up on my account?,balance_not_updated_after_cheque_or_cash_deposit,top_up_by_cash_or_cheque,0.65199815,30.1372,balance_not_updated_after_cheque_or_cash_deposit,0.9636141150351253,1.1909740278497338,level2
+PUB_1096,Can you freeze my account?  I just saw there are transactions on my account that I don't recognize.  How can I fix this?,card_payment_not_recognised,compromised_card,0.56170648,38.3842,compromised_card,0.5697608302784308,1.033711014315486,level1
+PUB_1103,What should I do to get transactions off of my account if I didn't make them?  My card must have been compromised and I need to freeze it asap!,card_payment_not_recognised,compromised_card,0.84950113,60.0288,compromised_card,0.7168546975985212,1.099554996471852,level1
+PUB_1110,I see a charge on my account that I don't recall making. I feel like my account may have been compromised.,card_payment_not_recognised,direct_debit_payment_not_recognised,0.39889701,35.615,extra_charge_on_statement,0.4853460327831161,1.0435109725221992,level2
+PUB_1114,Some of my card payments look different than where I purchased products from. Why is that?,card_payment_not_recognised,card_payment_fee_charged,0.21234979,34.3678,card_payment_not_recognised,0.15266522315158032,1.0678780381567776,level2
+PUB_1161,I'd rather not verify my identity.,why_verify_identity,unable_to_verify_identity,0.69942488,36.3976,unable_to_verify_identity,0.8245115298887717,0.9804750443436205,level2
+PUB_1165,What is the need to verify my identity?,why_verify_identity,verify_my_identity,0.73902856,28.0046,why_verify_identity,0.7982620222956655,0.939442019443959,level2
+PUB_1187,I won't verify my identity.,why_verify_identity,unable_to_verify_identity,0.96009141,38.7297,unable_to_verify_identity,0.9530281095482462,0.9574189898557961,level2
+PUB_1192,What other methods are there to verify my identity?,why_verify_identity,verify_my_identity,0.99613604,37.1964,verify_my_identity,0.7867344483173262,1.6776460106484592,level2
+PUB_1204,what do i do if my verification failed,unable_to_verify_identity,verify_my_identity,0.36688475,28.3225,verify_top_up,0.25851081600369524,0.968105043284595,level2
+PUB_1224,What's with not verifying my Id?,unable_to_verify_identity,why_verify_identity,0.74377848,31.8305,unable_to_verify_identity,0.8833801146451321,1.3255630037747324,level2
+PUB_1225,What do i need to verify my id?,unable_to_verify_identity,verify_my_identity,0.80850683,28.127,verify_my_identity,0.6884873483501651,1.1130330385640264,level2
+PUB_1258,Why can't I see my PIN?,get_physical_card,pin_blocked,0.56836439,28.985,get_physical_card,0.9193900937717857,1.4932850026525557,level1
+PUB_1260,Does my PIN come with my card?,get_physical_card,pin_blocked,0.64870035,34.4373,get_physical_card,0.9672568205284526,1.9195040222257376,level1
+PUB_1263,Is my PIN located on my account somewhere?,get_physical_card,pin_blocked,0.51457444,31.6248,get_physical_card,0.9729321953544177,1.0016209562309086,level1
+PUB_1269,I need my PIN,get_physical_card,pin_blocked,0.63113766,34.0419,get_physical_card,0.9798390061539921,0.9567280067130923,level1
+PUB_1296,Am I allowed to use any card to make a payment?,visa_or_mastercard,card_payment_fee_charged,0.80685043,29.2358,card_payment_fee_charged,0.23023511833703653,0.9546270011924207,level1
+PUB_1297,What are the available cards?,visa_or_mastercard,getting_spare_card,0.31246747,27.4998,order_physical_card,0.3572494709631136,0.9008340421132743,level1
+PUB_1299,Am I able to choose my card?,visa_or_mastercard,activate_my_card,0.25495743,27.575,visa_or_mastercard,0.7489867903856763,0.9504309855401516,level1
+PUB_1315,What major card payments are accepted?,visa_or_mastercard,declined_card_payment,0.27616287,27.2198,supported_cards_and_currencies,0.9230716557795402,0.9393219952471554,level1
+PUB_1321,WHERE IS MY MONEY I WAS USING MY CARD AND IT DISAPPEARED,topping_up_by_card,card_swallowed,0.23158159,31.6644,topping_up_by_card,0.5335421553824343,0.9729650337249041,level1
+PUB_1331,Where's the money that got charged to my card? It's not showing up in my account balance,topping_up_by_card,Refund_not_showing_up,0.21291861,39.9233,balance_not_updated_after_bank_transfer,0.8566990344098344,1.0116679477505386,level1
+PUB_1332,how can i top up?,topping_up_by_card,top_up_limits,0.55237655,27.0287,top_up_limits,0.9662201801912073,0.9222530061379075,level2
+PUB_1338,"i know i entered the right info, but my top up isn't in my balance",topping_up_by_card,pending_top_up,0.36553049,31.6126,topping_up_by_card,0.45107570909754996,1.0232999920845032,level2
+PUB_1340,Is there a way to transfer funds directly from my card?,topping_up_by_card,transfer_into_account,0.36167419,37.6795,topping_up_by_card,0.3749025110092206,0.9617809555493295,level1
+PUB_1346,How can someone add money to my account?,topping_up_by_card,top_up_by_cash_or_cheque,0.49894247,31.1324,transfer_into_account,0.29071622893369636,0.9350249893032014,level2
+PUB_1358,Why can't I see the top-up amount I just added to my account?,topping_up_by_card,pending_top_up,0.64538995,32.1988,pending_top_up,0.9029814245941229,1.0141839738935232,level2
+PUB_1360,How can i get multiple disposble cards.,disposable_card_limits,getting_spare_card,0.809909,30.1786,get_disposable_virtual_card,0.26483651376015976,1.7410069704055786,level1
+PUB_1386,Can you explain the virtual cards limit?,disposable_card_limits,getting_virtual_card,0.94120444,29.1462,getting_virtual_card,0.9210648290058733,0.9411639766767621,level1
+PUB_1391,How many virtual cards do I get?,disposable_card_limits,getting_virtual_card,0.79446188,28.5323,getting_virtual_card,0.9354795488386763,0.9457340347580612,level1
+PUB_1394,What can I use a virtual disposable card for?,disposable_card_limits,get_disposable_virtual_card,0.91674484,34.666,get_disposable_virtual_card,0.9865954629971917,1.0312910308130085,level1
+PUB_1401,someone is using my account,compromised_card,card_payment_not_recognised,0.16410819,26.9432,compromised_card,0.9681394169108788,0.9320839890278876,level1
+PUB_1404,Can I freeze my card right now?,compromised_card,card_not_working,0.38070653,36.1637,lost_or_stolen_card,0.7846572436034207,0.9488260257057846,level2
+PUB_1405,Freeze my account it's been hacked.,compromised_card,terminate_account,0.50215549,30.7488,compromised_card,0.8746803793860936,1.1220520245842636,level1
+PUB_1413,"I think my identity has been stolen, can you check on unauthorized charges?",compromised_card,lost_or_stolen_card,0.27457745,30.8249,compromised_card,0.3713533289655152,1.0072810109704733,level2
+PUB_1421,How do I freeze my card using the app?,compromised_card,card_not_working,0.622455,29.4561,card_linking,0.5488153963021437,0.9800840052776039,level2
+PUB_1425,How do I freeze my account?,compromised_card,terminate_account,0.96634851,29.9137,card_payment_not_recognised,0.5619126640869702,1.019404036924243,level1
+PUB_1431,"If I feel someone has my card information, can I get a new card?",compromised_card,card_about_to_expire,0.27256235,43.8009,compromised_card,0.6274197421488223,0.9707330027595162,level1
+PUB_1458,At what ATMS am I able to use the card?,atm_support,activate_my_card,0.12615865,38.8129,atm_support,0.9008685438471155,1.0544790420681238,level1
+PUB_1478,Is there places where I can't withdraw money?,atm_support,declined_cash_withdrawal,0.57352418,31.7378,atm_support,0.5455227094643941,0.9540939936414361,level2
+PUB_1485,"im so mad right now. theres several charges that I think my x boyfriend made on my card. the companys on the website wouldn't refund me my money, they told me to contact my bank. DO something please.",direct_debit_payment_not_recognised,Refund_not_showing_up,0.6080164,51.1908,transfer_fee_charged,0.1748879176912012,1.1777200270444155,level2
+PUB_1486,someone stole my money,direct_debit_payment_not_recognised,cash_withdrawal_not_recognised,0.55530392,42.5558,cash_withdrawal_not_recognised,0.40413103593155303,1.0892630089074373,level1
+PUB_1512,I am concerned about the security in my account and would like to make a dispute.,direct_debit_payment_not_recognised,lost_or_stolen_phone,0.16037775,32.4942,direct_debit_payment_not_recognised,0.30683773932849384,1.0045790113508701,level1
+PUB_1516,Someone has taken my money and I don't know who,direct_debit_payment_not_recognised,lost_or_stolen_phone,0.09787112,29.4888,cash_withdrawal_not_recognised,0.24479805769673957,1.1919350363314152,level1
+PUB_1517,I was charged on my account that shouldn't be there.,direct_debit_payment_not_recognised,card_payment_fee_charged,0.29572796,30.5063,cash_withdrawal_charge,0.28407300478233527,1.1618119897320867,level2
+PUB_1603,How do i finalize a card payment,pending_card_payment,card_payment_not_recognised,0.29990765,29.4517,card_payment_not_recognised,0.39844860170017893,1.0831429972313344,level2
+PUB_1622,How long do card transactions take to clear?,pending_card_payment,disposable_card_limits,0.17905833,29.2053,card_not_working,0.5114860053110766,1.1054929927922785,level1
+PUB_1626,"I was double charged, and the second charge is showing as ""pending"". How long will it be before I get my money back once the second charge has been refunded?",pending_card_payment,transaction_charged_twice,0.88399057,46.7887,transaction_charged_twice,0.9913531537467152,1.1414260370656848,level2
+PUB_1631,"My card is still pending, I've been waiting a while.",pending_card_payment,card_arrival,0.74305334,29.197,pending_card_payment,0.30852136415072445,1.2956300051882863,level1
+PUB_1664,I believe I left my smartphone at the hotel I was staying at.,lost_or_stolen_phone,lost_or_stolen_card,0.16594338,37.7909,lost_or_stolen_phone,0.8120060617117677,1.0473469737917185,level1
+PUB_1672,Someone stole my cards!,lost_or_stolen_phone,lost_or_stolen_card,0.96631966,35.4511,lost_or_stolen_card,0.8185105388073544,0.902143947314471,level1
+PUB_1689,"I wasn't charged the correct amount for an item I purchased, how can I fix this?",request_refund,card_payment_wrong_exchange_rate,0.37367641,39.5668,card_payment_wrong_exchange_rate,0.9760770044058791,1.0002880007959902,level2
+PUB_1721,Good morning. I tried to make a purchase with my credit card last night and again this morning. Both times it was declined. Can you investigate?,declined_transfer,declined_card_payment,0.54696891,39.511,declined_transfer,0.2711124582914791,1.07384700095281,level1
+PUB_1726,"How can I fix my card, it got declined twice.",declined_transfer,declined_card_payment,0.58869105,31.8362,transaction_charged_twice,0.8839293212703175,0.9823970030993223,level1
+PUB_1734,How do I contact customer support about a transfer?,declined_transfer,transfer_into_account,0.22402749,35.3348,declined_transfer,0.5993395606237795,1.133701007347554,level2
+PUB_1736,Why was I unable to do a transfer?,declined_transfer,failed_transfer,0.94438003,35.5942,failed_transfer,0.9887681552901575,0.9675120236352086,level2
+PUB_1737,Trouble transferring transaction contact for help,declined_transfer,transfer_not_received_by_recipient,0.24549592,37.2424,cancel_transfer,0.31629813593171485,0.9525930508971214,level2
+PUB_1739,When I try and to buy something using my card it keeps getting declined.,declined_transfer,declined_card_payment,0.92314451,29.6583,declined_transfer,0.8922120015556119,1.0204449645243585,level1
+PUB_1751,Double check your funds may be declined,declined_transfer,declined_card_payment,0.35143721,32.319,declined_cash_withdrawal,0.9339805020829416,1.0067810071632266,level1
+PUB_1752,I can't transfer money from my account.,declined_transfer,failed_transfer,0.67818474,28.2373,transfer_into_account,0.6775257055123449,1.160800049547106,level2
+PUB_1756,My card is being declined online. Could you tell me what might be broken or wrong with the account?,declined_transfer,card_not_working,0.40153565,32.9972,card_not_working,0.33213185311573357,1.0554189793765545,level1
+PUB_1758,"I was attempting to purchase a golf club off eBay yesterday, but my credit card was declined. I tried multiple times, and again this morning. Can you check into my card please?",declined_transfer,top_up_failed,0.56107188,54.8222,transaction_charged_twice,0.2035820669620679,1.1020330130122602,level1
+PUB_1762,"I requested a refund, and never received it. What can I do?",Refund_not_showing_up,request_refund,0.57765748,29.3226,Refund_not_showing_up,0.6852647121779775,0.9950829553417861,level2
+PUB_1775,I bought something and returned it and the money from the return isn't in my account.,Refund_not_showing_up,reverted_card_payment?,0.80831746,31.0511,reverted_card_payment?,0.8472588332837603,0.9914350230246782,level2
+PUB_1822,Why is my debit card being declined when I have money?,declined_card_payment,direct_debit_payment_not_recognised,0.56479997,31.582,direct_debit_payment_not_recognised,0.7068345924484868,0.9182009962387383,level2
+PUB_1838,How do you fix  my card payment?,declined_card_payment,card_payment_fee_charged,0.2438527,35.3553,declined_card_payment,0.5193273057817162,1.0041699861176312,level2
+PUB_1842,Why is my transfer not done yet?,pending_transfer,transfer_not_received_by_recipient,0.43656315,28.2353,balance_not_updated_after_bank_transfer,0.4387261610493298,0.9305169805884361,level2
+PUB_1855,"I transferred money yesterday, but it still isn't available?",pending_transfer,balance_not_updated_after_bank_transfer,0.96582453,29.2805,balance_not_updated_after_bank_transfer,0.4646671935701182,1.0336620034649968,level2
+PUB_1858,Why hasn't my transfer gone through yet?,pending_transfer,transfer_not_received_by_recipient,0.3558523,27.8359,transfer_not_received_by_recipient,0.2532407902000293,0.9489450021646917,level2
+PUB_1859,When will the transfer go through?,pending_transfer,balance_not_updated_after_bank_transfer,0.27573947,28.8186,failed_transfer,0.4762115943149537,0.932194001507014,level2
+PUB_1862,When will my transfer go through?,pending_transfer,balance_not_updated_after_bank_transfer,0.55006699,27.9028,failed_transfer,0.7151288454078619,1.4259410090744495,level2
+PUB_1864,When will the transfer be completed?,pending_transfer,transfer_not_received_by_recipient,0.6183735,34.1047,transfer_not_received_by_recipient,0.47518347157574486,0.9366180165670812,level2
+PUB_1866,"I would like to know why my payment is still pending, can you help?",pending_transfer,pending_card_payment,0.87368028,31.9873,pending_card_payment,0.9458858771116658,0.9598690085113049,level1
+PUB_1867,Someone transferred money to me and it doesn't show,pending_transfer,balance_not_updated_after_bank_transfer,0.60849718,30.8653,balance_not_updated_after_bank_transfer,0.6869947584513796,0.9841899736784399,level2
+PUB_1875,The transfer is coming up as pending the payment is due today. Will I be charged a fee?,pending_transfer,transfer_fee_charged,0.32972395,33.4458,pending_card_payment,0.48043371126069273,0.9974269778467715,level2
+PUB_1877,My transfer hasn't gone through yet.,pending_transfer,failed_transfer,0.46157635,40.7644,pending_transfer,0.5531915866986635,0.967164000030607,level2
+PUB_1922,I was retrieving money and my card wouldn't remove.,card_swallowed,declined_cash_withdrawal,0.46787082,37.8095,lost_or_stolen_card,0.13416183503249607,0.9702639654278755,level1
+PUB_1934,My ATM got stuck and I'm not sure what to do.,card_swallowed,declined_cash_withdrawal,0.25185688,31.9998,card_swallowed,0.9497926272291272,0.9841489954851568,level1
+PUB_1939,ATM still has my card,card_swallowed,pending_cash_withdrawal,0.62312269,27.5049,card_arrival,0.43110278963125914,1.2331369798630476,level1
+PUB_1953,I was taking out funds and was unable to regain my card.,card_swallowed,declined_cash_withdrawal,0.74215809,37.3937,verify_source_of_funds,0.10985700939060844,0.9473719983361661,level1
+PUB_1958,WTF??? I tried to withdraw some money at a Metro bank on High St. Kensington and without any notice it disappeared in the machine. The bank was already closed so I couldn't do anything. How do I get it back?,card_swallowed,declined_cash_withdrawal,0.54937107,70.9978,pending_cash_withdrawal,0.21811745489913795,1.660708978306502,level1
+PUB_2008,Why do you need all this information about my Source of Funds?,verify_source_of_funds,why_verify_identity,0.91812791,28.6358,verify_source_of_funds,0.9793976304628338,1.1699480237439275,level2
+PUB_2045,How long until my transfer goes through?,transfer_timing,pending_transfer,0.77629136,30.4696,pending_transfer,0.7581572950094406,1.2549040256999433,level2
+PUB_2047,What is the fastest that I can make a transfer?,transfer_timing,balance_not_updated_after_bank_transfer,0.2331101,29.8513,failed_transfer,0.6215448300027879,1.0187080479227006,level2
+PUB_2048,how long dies it take for transfers to reflect on my balance,transfer_timing,balance_not_updated_after_bank_transfer,0.95867452,31.4334,balance_not_updated_after_bank_transfer,0.9935725393416088,0.9856739779934287,level2
+PUB_2055,When does the money get transferred to my account,transfer_timing,balance_not_updated_after_bank_transfer,0.47120334,34.3163,balance_not_updated_after_bank_transfer,0.7714696417692801,1.0141839738935232,level2
+PUB_2063,How long does it take for a transfer?,transfer_timing,balance_not_updated_after_bank_transfer,0.38187492,31.0954,transfer_timing,0.5653354057040532,0.9590890258550644,level2
+PUB_2070,What would the approximate delivery date be if I transferred something urgently to China?,transfer_timing,card_about_to_expire,0.27201928,32.9965,transfer_timing,0.583470819102782,1.12395198084414,level1
+PUB_2092,My card is being declined for a purchase. I bought items before and the card worked. Do you know what the problem is?,reverted_card_payment?,declined_card_payment,0.94428434,36.9068,declined_card_payment,0.4496948356599709,1.1637330171652138,level2
+PUB_2102,"I am attempting to make a purchase online, but my card is not working.  I know there are funds available, is this an issue on the banks end?",reverted_card_payment?,declined_card_payment,0.2822629,41.1463,card_not_working,0.18694594379350948,1.0869610123336315,level2
+PUB_2130,I need a new Pin how do I go about that?,change_pin,get_physical_card,0.42965709,31.5872,change_pin,0.5735282751900254,0.9664110257290304,level1
+PUB_2146,May I receive a different card pin,change_pin,get_physical_card,0.89296709,35.4121,get_physical_card,0.878287698753729,0.9729370358400047,level1
+PUB_2153,How do I update the PIN on my account?,change_pin,pin_blocked,0.49615139,29.4419,get_physical_card,0.9877031548152001,1.0990760056301951,level2
+PUB_2154,I need a new PIN.,change_pin,pin_blocked,0.9051677,28.6271,change_pin,0.9280103032707833,0.9597279713489115,level2
+PUB_2164,I had a transfer blocked,beneficiary_not_allowed,transfer_fee_charged,0.24011146,30.6347,pin_blocked,0.8862031854153414,0.9207540424540639,level2
+PUB_2166,How do I do a successful transfer to an account?,beneficiary_not_allowed,transfer_into_account,0.58434607,32.2932,beneficiary_not_allowed,0.9472813366870286,1.3618259690701962,level2
+PUB_2190,The account transfer I was trying to do failed.,beneficiary_not_allowed,failed_transfer,0.81569284,30.9607,beneficiary_not_allowed,0.5041863046552721,0.9665620164014399,level2
+PUB_2195,Can you help with a transfer to an account,beneficiary_not_allowed,transfer_into_account,0.71905726,39.8772,beneficiary_not_allowed,0.7075275947150962,0.9406280005350709,level2
+PUB_2212,Do charge fees for transfers?,transfer_fee_charged,top_up_by_bank_transfer_charge,0.72665125,28.0009,transfer_fee_charged,0.9113889540534728,0.9378530085086823,level1
+PUB_2215,"Why did I get charged for something I bought online? Even though it was international, I thought it would be covered.",transfer_fee_charged,card_payment_fee_charged,0.34235378,46.0848,reverted_card_payment?,0.23296344229930246,1.1215409613214433,level1
+PUB_2233,What extra charges are there?,transfer_fee_charged,card_payment_fee_charged,0.34416867,32.7457,extra_charge_on_statement,0.6378794385144261,1.1194669641554356,level1
+PUB_2236,I was charged for something I didn't expect,transfer_fee_charged,card_payment_not_recognised,0.62184277,31.679,transfer_fee_charged,0.3180534508709153,1.0747920023277402,level1
+PUB_2248,Is it possible for me to get money out in a different currency?,receiving_money,exchange_via_app,0.4525889,30.7116,receiving_money,0.7001738803302131,1.166993984952569,level1
+PUB_2252,Is GBP a supported currency?,receiving_money,exchange_via_app,0.95340203,46.8685,receiving_money,0.45573859717402326,1.1543279979377985,level1
+PUB_2266,How do I deposit my paycheck to this account?,receiving_money,transfer_into_account,0.28929604,29.3485,receiving_money,0.7896156169518589,0.9615489980205894,level2
+PUB_2279,Can I get my paycheck through here?,receiving_money,verify_source_of_funds,0.20868084,34.2844,receiving_money,0.880898387401772,0.9771030163392425,level1
+PUB_2300,What are your policies for card transfers?,failed_transfer,transfer_into_account,0.60892619,41.3504,card_delivery_estimate,0.1365613211971491,0.9559390018694103,level2
+PUB_2305,What is stopping my money from transferring?,failed_transfer,beneficiary_not_allowed,0.24013157,44.218,transfer_into_account,0.7425012684322086,1.3195520150475204,level2
+PUB_2313,help me with my transfer,failed_transfer,declined_transfer,0.61635833,34.6234,declined_transfer,0.9691481032293152,1.0752140078693628,level2
+PUB_2321,"I'm out of money, can I add money with my bank?",transfer_into_account,top_up_by_cash_or_cheque,0.31627871,58.3421,transfer_into_account,0.1421166567804813,0.9559720056131482,level1
+PUB_2323,"I don't understand how to top up my account, can you please explain the process?",transfer_into_account,topping_up_by_card,0.34710445,34.3638,transfer_into_account,0.9068072430763437,1.0781820164993405,level1
+PUB_2328,Can I add funds to the card directly from my bank account?,transfer_into_account,card_linking,0.17646063,43.7715,transfer_into_account,0.31677076246243063,0.9761090041138232,level1
+PUB_2338,How do I top up my card?,transfer_into_account,topping_up_by_card,0.99209338,47.7597,topping_up_by_card,0.9971486726631882,0.8932530181482434,level1
+PUB_2340,How can I fund my top-up account using my bank account?,transfer_into_account,top_up_by_cash_or_cheque,0.33566463,29.9353,transfer_into_account,0.9239276167367265,1.292247965466231,level1
+PUB_2341,What methods can I use to add money to my account?,transfer_into_account,supported_cards_and_currencies,0.58838833,28.4834,supported_cards_and_currencies,0.9572935152308645,1.0388249647803605,level1
+PUB_2342,"I would like to use the bank transfer feature, but I can't find it. Can you please give me the details?",transfer_into_account,balance_not_updated_after_bank_transfer,0.41706246,42.8117,edit_personal_details,0.21334820095621726,1.0575189953669906,level2
+PUB_2351,How does a transfer work?,transfer_into_account,failed_transfer,0.63958145,26.7323,failed_transfer,0.6299442309357396,0.9192670113407075,level2
+PUB_2364,Can you give me information about verification code?,verify_top_up,passcode_forgotten,0.2982707,36.5528,verify_top_up,0.9545235440706662,0.9841360151767731,level1
+PUB_2429,Can i have a card to my daughter?,getting_spare_card,order_physical_card,0.56009354,34.4284,getting_spare_card,0.47556473932720483,0.9644860401749611,level2
+PUB_2453,What type of deposits do you accept into my account?,top_up_by_cash_or_cheque,supported_cards_and_currencies,0.81666143,30.5868,supported_cards_and_currencies,0.55546947328837,1.020224008243531,level1
+PUB_2468,how come i can't find anywhere to load using cash,top_up_by_cash_or_cheque,declined_cash_withdrawal,0.64467738,30.1099,top_up_by_cash_or_cheque,0.5075103317815693,0.9710140293464065,level1
+PUB_2469,What can I pay with? Does cash work?,top_up_by_cash_or_cheque,apple_pay_or_google_pay,0.2497458,29.4314,card_acceptance,0.4294396382437205,0.9230620344169438,level1
+PUB_2477,How can I top-up my card?,top_up_by_cash_or_cheque,topping_up_by_card,0.95135714,40.7659,topping_up_by_card,0.5309007277654036,1.2192589929327369,level2
+PUB_2499,Is a non-electronic card available as well,order_physical_card,get_disposable_virtual_card,0.41564955,37.9541,country_support,0.15395589226753104,0.9853470255620778,level2
+PUB_2500,How much does it cost in fees to use your card?,order_physical_card,top_up_by_card_charge,0.56369675,32.5103,top_up_by_card_charge,0.8950661360656285,0.9186630486510694,level1
+PUB_2503,can I have a non virtual card?,order_physical_card,getting_virtual_card,0.94529703,27.9307,getting_virtual_card,0.998648144722125,0.9821699932217598,level2
+PUB_2523,My non-physical card will not work,virtual_card_not_working,card_not_working,0.95712068,34.4066,card_not_working,0.9723974215626376,1.0306250187568367,level2
+PUB_2525,Why is my virtual card is being declined?,virtual_card_not_working,declined_card_payment,0.82116916,35.8886,getting_virtual_card,0.9311828997085714,1.0456580203026533,level1
+PUB_2532,Why was my virtual card declined when attempting to setup automatic billing?,virtual_card_not_working,declined_card_payment,0.38822767,34.4156,automatic_top_up,0.9219887569566226,1.0621800320222974,level1
+PUB_2544,My card is just not working at this time.,virtual_card_not_working,card_not_working,0.87554694,29.1543,card_not_working,0.7773060389422726,1.8106260104104877,level2
+PUB_2546,My payments from my virtual card keep getting rejected.,virtual_card_not_working,declined_card_payment,0.30649461,39.6414,virtual_card_not_working,0.5953451867011069,2.262433001305908,level1
+PUB_2563,Can you look to make sure the exchange rate is correct,wrong_exchange_rate_for_cash_withdrawal,card_payment_wrong_exchange_rate,0.48135453,30.7526,card_payment_wrong_exchange_rate,0.8938718883770127,1.0358940344303846,level1
+PUB_2569,A wrong exchange rate was applied to a transaction made abroad.,wrong_exchange_rate_for_cash_withdrawal,card_payment_wrong_exchange_rate,0.53603285,28.4008,wrong_exchange_rate_for_cash_withdrawal,0.99430091115302,0.9626210085116327,level1
+PUB_2571,Is there a fee for exchanging cash?,wrong_exchange_rate_for_cash_withdrawal,exchange_charge,0.65610349,38.6491,exchange_charge,0.91967050401559,1.4313340070657432,level1
+PUB_2575,Will there be additional costs of I make a withdrawal from a local ATM of British pounds? I need some cash to feel comfortable on the journey home,wrong_exchange_rate_for_cash_withdrawal,cash_withdrawal_charge,0.40985387,69.0413,wrong_amount_of_cash_received,0.11499413424181498,1.3220800319686532,level2
+PUB_2580,I took out a foreign currency and the exchange rate is wrong.,wrong_exchange_rate_for_cash_withdrawal,card_payment_wrong_exchange_rate,0.4846959,44.6537,card_payment_wrong_exchange_rate,0.629298225835073,1.0244190343655646,level1
+PUB_2606,I would like a temporary virtual card,get_disposable_virtual_card,getting_virtual_card,0.96488333,33.1275,getting_virtual_card,0.992987333733207,0.9825300076045096,level2
+PUB_2617,how do i get a virtual card for one time use,get_disposable_virtual_card,getting_virtual_card,0.83451408,28.9971,get_disposable_virtual_card,0.6406722741324662,1.0449750116094947,level2
+PUB_2619,Can i get a single use virtual card,get_disposable_virtual_card,getting_virtual_card,0.67568672,28.1967,get_disposable_virtual_card,0.8200768319242434,1.109568984247744,level2
+PUB_2622,how does a virtual card work,get_disposable_virtual_card,getting_virtual_card,0.88444228,29.2837,getting_virtual_card,0.8249104129537662,0.9585180087015033,level2
+PUB_2636,Can i get a throw away card,get_disposable_virtual_card,order_physical_card,0.7193044,26.7082,visa_or_mastercard,0.11973340797528478,0.9863199666142464,level2
+PUB_2637,how many transactions can i make with a disposable card,get_disposable_virtual_card,disposable_card_limits,0.99747016,30.1729,disposable_card_limits,0.9998915568508846,0.9786270093172789,level1
+PUB_2649,Why didn`t my topup go through?,top_up_failed,top_up_reverted,0.51521011,28.1859,top_up_reverted,0.8840393430874082,1.180069986730814,level2
+PUB_2653,Why would my topup not go through?,top_up_failed,top_up_reverted,0.8572226,29.3943,top_up_failed,0.9170828690310261,0.9901990415528417,level2
+PUB_2657,My funding to my card didn't go through.,top_up_failed,declined_card_payment,0.69941176,35.1135,declined_card_payment,0.8499177755696158,0.9646350517868996,level1
+PUB_2675,"I really need money from my card today, but my card is getting declined. Please help!!",top_up_failed,declined_card_payment,0.63660599,31.8559,declined_card_payment,0.34175224337803156,1.214340969454497,level1
+PUB_2685,How long does it take for an international transfer into my account?,balance_not_updated_after_bank_transfer,transfer_timing,0.66794073,32.1273,balance_not_updated_after_bank_transfer,0.9825250773852813,1.0633539641276002,level2
+PUB_2687,When will my transfer be available in my account.,balance_not_updated_after_bank_transfer,transfer_timing,0.94256774,29.8167,transfer_timing,0.8755503892793316,0.9983599884435534,level2
+PUB_2691,How long does a UK transfer take?,balance_not_updated_after_bank_transfer,transfer_timing,0.91980277,32.3782,balance_not_updated_after_bank_transfer,0.7606640446202002,0.9890219662338495,level2
+PUB_2694,I made an out of country transfer and it hasn't went through yet.,balance_not_updated_after_bank_transfer,transfer_not_received_by_recipient,0.60499833,33.3149,transfer_not_received_by_recipient,0.3837864796918384,0.9860439458861947,level2
+PUB_2701,I transferred some money but it is yet to arrive.,balance_not_updated_after_bank_transfer,transfer_not_received_by_recipient,0.99258174,47.0279,transfer_not_received_by_recipient,0.9763254642937657,0.9633249719627202,level2
+PUB_2703,Why don't I have my transfer?,balance_not_updated_after_bank_transfer,failed_transfer,0.88684108,30.4965,failed_transfer,0.7263675715873267,0.9525700006633997,level2
+PUB_2708,How long until my transfer will be available to me,balance_not_updated_after_bank_transfer,pending_transfer,0.73106449,37.9826,pending_transfer,0.7782599651068747,1.0279410053044558,level2
+PUB_2711,My transfer is pending.,balance_not_updated_after_bank_transfer,pending_transfer,0.99863773,30.0655,pending_transfer,0.9999585783067539,0.9646820253692567,level2
+PUB_2713,Where is my transfer from [country]?,balance_not_updated_after_bank_transfer,transfer_timing,0.88011595,29.9081,transfer_timing,0.9237091322129634,0.9737030486576259,level2
+PUB_2720,Think someone has took money out with my card. What shall I do?,cash_withdrawal_not_recognised,compromised_card,0.49291652,32.7732,compromised_card,0.6001395511648036,1.023586024530232,level1
+PUB_2746,How do I cancel my card? There are charges on my account that I didn't make.,cash_withdrawal_not_recognised,card_payment_not_recognised,0.6906295,38.0135,card_payment_not_recognised,0.8093119994181706,1.067603996489197,level1
+PUB_2761,whats your exchange rate,exchange_charge,exchange_rate,0.99306621,42.9153,exchange_rate,0.9950888472489966,0.9568009991198778,level2
+PUB_2763,Where do I find the exchange rate?,exchange_charge,exchange_rate,0.99759189,44.8238,exchange_rate,0.9977671904210917,0.9520919993519783,level2
+PUB_2785,how much you charge for exhcange,exchange_charge,top_up_by_card_charge,0.59423795,30.7003,exchange_charge,0.6210955497000747,0.9426160249859095,level1
+PUB_2802,i was charged when i used a us issued card. why and what cards are free to use to add money,top_up_by_card_charge,supported_cards_and_currencies,0.71267914,35.0985,supported_cards_and_currencies,0.3979601135974084,1.0498620104044676,level1
+PUB_2852,WHAT CAN I DO AFTER THE CARD MISSING,activate_my_card,lost_or_stolen_card,0.39176904,27.6309,lost_or_stolen_card,0.5967096444257369,1.1495619546622038,level1
+PUB_2890,Why did I get a fee?,cash_withdrawal_charge,card_payment_fee_charged,0.787238,47.9494,card_payment_fee_charged,0.8261865721408492,0.9169639670290053,level1
+PUB_2917,"When I got cash, I'm pretty sure there was a glitch that overcharged me.",cash_withdrawal_charge,wrong_exchange_rate_for_cash_withdrawal,0.63358972,33.1332,wrong_exchange_rate_for_cash_withdrawal,0.7501824810760103,1.0090169962495565,level2
+PUB_3012,I need to verify my identity,verify_my_identity,why_verify_identity,0.72850521,28.1307,why_verify_identity,0.9835443929797816,0.9063429897651076,level2
+PUB_3013,I need some help with identity verification.,verify_my_identity,unable_to_verify_identity,0.65359936,28.7419,unable_to_verify_identity,0.6812075685466201,0.9731260361149907,level2
+PUB_3024,do the details of my profile have to match my documents,verify_my_identity,edit_personal_details,0.80310588,53.4129,edit_personal_details,0.8629567436173095,1.1042020050808787,level2
+PUB_3035,Is there any way to verify who I am?,verify_my_identity,why_verify_identity,0.49883909,28.3762,why_verify_identity,0.8700197061545007,1.115333056077361,level2
+PUB_3058,Where can I find your locations?,country_support,verify_source_of_funds,0.10398139,29.993,atm_support,0.5318350529437629,1.0540570365265012,level1
+PUB_3079,Can the card be mailed and used in Europe?,country_support,card_about_to_expire,0.30467259,30.5495,country_support,0.32831080880469626,1.2206409592181444,level1

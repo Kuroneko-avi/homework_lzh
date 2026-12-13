@@ -1,0 +1,17 @@
+{
+  "format": "PASS (local replica, not teacher script)",
+  "correct": 8,
+  "n": 10,
+  "wrong": [
+    {
+      "id": "SAMPLE3_01",
+      "prediction": "card_linking",
+      "label": "activate_my_card"
+    },
+    {
+      "id": "SAMPLE3_09",
+      "prediction": "exchange_via_app",
+      "label": "exchange_rate"
+    }
+  ]
+}

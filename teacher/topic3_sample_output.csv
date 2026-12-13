@@ -1,0 +1,11 @@
+﻿id,pred_label,confidence,latency_ms
+SAMPLE3_01,activate_my_card,0.9350,33.40
+SAMPLE3_02,card_delivery_estimate,0.8710,34.10
+SAMPLE3_03,pin_blocked,0.9420,32.90
+SAMPLE3_04,Refund_not_showing_up,0.8540,35.00
+SAMPLE3_05,reverted_card_payment?,0.8180,35.60
+SAMPLE3_06,wrong_amount_of_cash_received,0.9030,33.80
+SAMPLE3_07,top_up_by_card_charge,0.8610,34.50
+SAMPLE3_08,transfer_not_received_by_recipient,0.8490,34.90
+SAMPLE3_09,exchange_rate,0.9160,33.20
+SAMPLE3_10,terminate_account,0.9580,32.70
